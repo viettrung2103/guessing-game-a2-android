@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Guess Game A2</string>
+    <string name="question">Guess the number</string>
+    <string name="guess_num_label">Guess number (1-100):</string>
+    <string name="less_wrong_answer">Your guess %s is less than the secret number</string>
+    <string name="more_wrong_answer">Your guess %s is more than the secret number</string>
+    <string name="correct_answer">Your guess is correct. The secret number is %s</string>
+    <string name="invalid_answer">Your guess %s is invalid. Guess number must be between 1 and 100</string>
+
+</resources>
